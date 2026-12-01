@@ -10,7 +10,7 @@
 
 | 平台 | 版本 | 大小 | 安装包 |
 |:---|:---|--:|:---|
-| Android 8.0+ | `0.5.5` | 175 MB | [mwguide-0.5.5.apk](https://github.com/Sirin12315/mwyes/releases/download/v0.5.5/mwguide-0.5.5.apk) |
+| Android 8.0+ | `0.5.4` | 175 MB | [mwguide-0.5.4.apk](https://github.com/Sirin12315/mwyes/releases/download/v0.5.4/mwguide-0.5.4.apk) |
 | Windows 10+ | `0.3.0` | 129 MB | [mwguide-pc-0.3.0-setup.exe](https://github.com/Sirin12315/mwyes/releases/download/pc-0.3.0/mwguide-pc-0.3.0-setup.exe) |
 
 ## 界面
